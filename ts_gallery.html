@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Team Spirit — Составы и трофеи</title>
+    <link rel="stylesheet" href="./ts_gallery.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="gallery-header">
+        <div class="header-content">
+            <h1>Team Spirit</h1> 
+            <p class="subtitle">Составы и достижения: <span class="theme-name">Dota 2 / CS2</span></p>
+        </div>
+        <nav class="main-nav">
+            <ul class="nav-grid">
+                <li><a href="./index.html" class="nav-link">Главная</a></li>
+                <li><a href="./ts_gallery.html" class="nav-link active">Составы</a></li>
+                <li><a href="./contacts.html" class="nav-link">Контакты</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main class="gallery-container">
+         <div class="controls-panel">
+            <div class="stats">
+                <span class="stat-item">
+                    <i class="fas fa-users"></i> Игроков: <span id="image-counter">10</span>
+                </span>
+                <span class="stat-item">
+                    <i class="fas fa-trophy"></i> Всего лайков: <span id="total-likes">8</span>
+                </span>
+            </div>
+            <div class="view-controls">
+                <button id="grid-view" class="view-btn active">
+                    <i class="fas fa-th"></i> Сетка
+                </button>
+                <button id="list-view" class="view-btn">
+                    <i class="fas fa-list"></i> Список
+                </button>
+            </div>
+        </div>
+        <div class="filters">
+            <h3><i class="fas fa-filter"></i> Дисциплины:</h3>
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">все</button>
+                <button class="filter-btn" data-filter="dota2">Dota 2</button>
+                <button class="filter-btn" data-filter="cs2">CS2</button>
+            </div>
+        </div>
+        <div class="gallery-grid" id="image-gallery">
+            <!-- Dota 2 состав -->
+            <article class="image-card" data-category="dota2">
+                <div class="card-image">
+                    <img src="./assets/yatoro.webp" alt="Yatoro" class="gallery-img" loading="lazy">
+                    <div class="image-overlay">
+                        <button class="like-btn" data-id="1">
+                            <i class="far fa-heart"></i>
+                            <span class="like-count">0</span>
+                        </button>
+                        <button class="zoom-btn">
+                            <i class="fas fa-expand"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <h3 class="image-title">Yatoro</h3>
+                    <p class="image-date"><i class="fas fa-trophy"></i> Позиция: Carry</p>
+                    <p class="image-description">Двукратный чемпион The International (2021, 2023). Лучший керри мира по версии многих аналитиков. Его Morphling, Spectre и Faceless Void сломали мету на TI12.</p>
+                    <div class="image-tags">
+                        <span class="tag">Dota 2</span>
+                        <span class="tag">TI Winner</span>
+                        <span class="tag">Carry</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="image-card" data-category="dota2">
+                <div class="card-image">
+                    <img src="./assets/larl.webp" alt="Larl" class="gallery-img" loading="lazy">
+                    <div class="image-overlay">
+                        <button class="like-btn" data-id="2">
+                            <i class="far fa-heart"></i>
+                            <span class="like-count">0</span>
+                        </button>
+                        <button class="zoom-btn">
+                            <i class="fas fa-expand"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <h3 class="image-title">Larl</h3>
+                    <p class="image-date"><i class="fas fa-trophy"></i> Позиция: Mid</p>
+                    <p class="image-description">Чемпион The International 2023. Пришёл в команду в 2023 году и сразу помог Spirit выиграть главный турнир года. Лучший Primeur Kid мира.</p>
+                    <div class="image-tags">
+                        <span class="tag">Dota 2</span>
+                        <span class="tag">TI Winner</span>
+                        <span class="tag">Mid</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="image-card" data-category="dota2">
+                <div class="card-image">
+                    <img src="./assets/collapse.webp" alt="Collapse" class="gallery-img" loading="lazy">
+                    <div class="image-overlay">
+                        <button class="like-btn" data-id="3">
+                            <i class="far fa-heart"></i>
+                            <span class="like-count">0</span>
+                        </button>
+                        <button class="zoom-btn">
+                            <i class="fas fa-expand"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <h3 class="image-title">Collapse</h3>
+                    <p class="image-date"><i class="fas fa-trophy"></i> Позиция: Offlane</p>
+                    <p class="image-description">Двукратный чемпион TI. Легендарный Magnus, который уничтожил Team Secret в гранд-финале TI10 и Gaimin Gladiators в TI12. Лучший оффлейнер мира.</p>
+                    <div class="image-tags">
+                        <span class="tag">Dota 2</span>
+                        <span class="tag">TI Winner</span>
+                        <span class="tag">Offlane</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="image-card" data-category="dota2">
+                <div class="card-image">
+                    <img src="./assets/mira.webp" alt="Mira" class="gallery-img" loading="lazy">
+                    <div class="image-overlay">
+                        <button class="like-btn" data-id="4">
+                            <i class="far fa-heart"></i>
+                            <span class="like-count">0</span>
+                        </button>
+                        <button class="zoom-btn">
+                            <i class="fas fa-expand"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <h3 class="image-title">Mira</h3>
+                    <p class="image-date"><i class="fas fa-trophy"></i> Позиция: Support 4</p>
+                    <p class="image-description">Двукратный чемпион TI. Один из лучших саппортов мира. Его Rubick и Tiny на TI10 стали легендарными.</p>
+                    <div class="image-tags">
+                        <span class="tag">Dota 2</span>
+                        <span class="tag">TI Winner</span>
+                        <span class="tag">Support</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="image-card" data-category="dota2">
+                <div class="card-image">
+                    <img src="./assets/miposhka.webp" alt="Miposhka" class="gallery-img" loading="lazy">
+                    <div class="image-overlay">
+                        <button class="like-btn" data-id="5">
+                            <i class="far fa-heart"></i>
+                            <span class="like-count">0</span>
+                        </button>
+                        <button class="zoom-btn">
+                            <i class="fas fa-expand"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <h3 class="image-title">Miposhka</h3>
+                    <p class="image-date"><i class="fas fa-trophy"></i> Позиция: Captain / Support 5</p>
+                    <p class="image-description">Двукратный чемпион TI. Капитан и лидер Team Spirit. Лучший драфтер в мире, привёл команду к двум Aegis Champions.</p>
+                    <div class="image-tags">
+                        <span class="tag">Dota 2</span>
+                        <span class="tag">TI Winner</span>
+                        <span class="tag">Captain</span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- CS2 состав -->
+            <article class="image-card" data-category="cs2">
+                <div class="card-image">
+                    <img src="./assets/donk.webp" alt="donk" class="gallery-img" loading="lazy">
+                    <div class="image-overlay">
+                        <button class="like-btn" data-id="6">
+                            <i class="far fa-heart"></i>
+                            <span class="like-count">0</span>
+                        </button>
+                        <button class="zoom-btn">
+                            <i class="fas fa-expand"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <h3 class="image-title">donk</h3>
+                    <p class="image-date"><i class="fas fa-trophy"></i> Позиция: Рифлер</p>
+                    <p class="image-description">Вундеркинд CS2. MVP BLAST Premier World Final 2024. Лучший игрок мира по версии HLTV в 2024 году. Рейтинг 1.35 на крупных турнирах.</p>
+                    <div class="image-tags">
+                        <span class="tag">CS2</span>
+                        <span class="tag">MVP</span>
+                        <span class="tag">Рифлер</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="image-card" data-category="cs2">
+                <div class="card-image">
+                    <img src="./assets/sh1ro.webp" alt="sh1ro" class="gallery-img" loading="lazy">
+                    <div class="image-overlay">
+                        <button class="like-btn" data-id="7">
+                            <i class="far fa-heart"></i>
+                            <span class="like-count">0</span>
+                        </button>
+                        <button class="zoom-btn">
+                            <i class="fas fa-expand"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <h3 class="image-title">sh1ro</h3>
+                    <p class="image-date"><i class="fas fa-trophy"></i> Позиция: AWPer (снайпер)</p>
+                    <p class="image-description">Топ-3 снайпер мира 2024. Ключевой игрок в победе на BLAST Premier World Final 2024. Стабильность и хладнокровие.</p>
+                    <div class="image-tags">
+                        <span class="tag">CS2</span>
+                        <span class="tag">AWPer</span>
+                        <span class="tag">Снайпер</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="image-card" data-category="cs2">
+                <div class="card-image">
+                    <img src="./assets/magixx.webp" alt="magixx" class="gallery-img" loading="lazy">
+                    <div class="image-overlay">
+                        <button class="like-btn" data-id="8">
+                            <i class="far fa-heart"></i>
+                            <span class="like-count">0</span>
+                        </button>
+                        <button class="zoom-btn">
+                            <i class="fas fa-expand"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <h3 class="image-title">magixx</h3>
+                    <p class="image-date"><i class="fas fa-trophy"></i> Позиция: Капитан / IGL</p>
+                    <p class="image-description">Капитан CS2 состава. Опытный рифлер, прошёл с командой путь от топ-20 до топ-3 мира. Привёл команду к топ-4 PGL Major Copenhagen 2024 и победе на BLAST Premier World Final 2024.</p>
+                    <div class="image-tags">
+                        <span class="tag">CS2</span>
+                        <span class="tag">Captain</span>
+                        <span class="tag">IGL</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="image-card" data-category="cs2">
+                <div class="card-image">
+                    <img src="./assets/zont1x.webp" alt="zont1x" class="gallery-img" loading="lazy">
+                    <div class="image-overlay">
+                        <button class="like-btn" data-id="9">
+                            <i class="far fa-heart"></i>
+                            <span class="like-count">0</span>
+                        </button>
+                        <button class="zoom-btn">
+                            <i class="fas fa-expand"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <h3 class="image-title">zont1x</h3>
+                    <p class="image-date"><i class="fas fa-trophy"></i> Позиция: Энтри / Рифлер</p>
+                    <p class="image-description">Молодой талант. Один из лучших энтри-фригеров СНГ. Отличается агрессивным стилем игры.</p>
+                    <div class="image-tags">
+                        <span class="tag">CS2</span>
+                        <span class="tag">Энтри</span>
+                        <span class="tag">Рифлер</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="image-card" data-category="cs2">
+                <div class="card-image">
+                    <img src="./assets/tnir.webp" alt="tnir" class="gallery-img" loading="lazy">
+                    <div class="image-overlay">
+                        <button class="like-btn" data-id="10">
+                            <i class="far fa-heart"></i>
+                            <span class="like-count">0</span>
+                        </button>
+                        <button class="zoom-btn">
+                            <i class="fas fa-expand"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <h3 class="image-title">tnir</h3>
+                    <p class="image-date"><i class="fas fa-trophy"></i> Позиция: Рифлер</p>
+                    <p class="image-description">Молодой и перспективный игрок Team Spirit. Пришёл в команду в 2025 году. Отличается нестандартными тактическими решениями и отличной коммуникацией. Хорошо показывает себя на рифлерских позициях.</p>
+                    <div class="image-tags">
+                        <span class="tag">CS2</span>
+                        <span class="tag">Рифлер</span>
+                        <span class="tag">Новичок</span>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </main>
+    <aside class="gallery-info">
+        <h3><i class="fas fa-trophy"></i> Выигранные турниры Team Spirit</h3>
+        <p>🏆 The International 10 (2021) — Dota 2 — $18,2 млн<br>
+        🏆 The International 12 (2023) — Dota 2 — $1,5 млн<br>
+        🏆 Riyadh Masters 2023 — Dota 2 — $1,5 млн (2 место)<br>
+        🏆 BLAST Premier World Final 2024 — CS2 — $1 млн<br>
+        🏆 IEM Katowice 2024 — CS2 — топ-3<br>
+        🏆 PGL Major Copenhagen 2024 — CS2 — топ-4<br>
+        Общий призовой фонд: более $42 млн</p>
+    </aside>
+    <footer class="gallery-footer">
+        <div class="footer-content">
+            <p>© <span id="current-year">2026</span> Team Spirit Макагон Ростислав. Все права защищены (наверно).</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

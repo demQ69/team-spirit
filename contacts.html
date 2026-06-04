@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Скаутинг — Team Spirit</title>
+    <link rel="stylesheet" href="./contacts.css">
+</head>
+<body>
+    <header class="header">
+        <h1 class="page-title">🎮 Скаутинг Team Spirit</h1>
+        <div class="subhead">Найди свой путь в киберспорт — заполни анкету и покажи себя</div>
+        <nav class="header__nav">
+            <ul class="header__list">
+                <li class="header__li"><a href="./index.html">Главная</a></li>
+                <li class="header__li"><a href="./ts_gallery.html">Составы</a></li>
+                <li class="header__li"><a href="./contacts.html">Скаутинг</a></li>
+            </ul>
+        </nav>
+    </header>
+    <div class="container">
+        <div class="contacts-grid">
+            <div class="card dev-info">
+                <h3>Информация для скаутов</h3>
+                <p><strong>Организация:</strong> Team Spirit</p>
+                <p><strong>Контактный email:</strong> <a href="mailto:cheshir@teamspirit.ru" style="color:#3a86ff;">cheshir@teamspirit.ru</a></p>
+                <p><strong>Дисциплины:</strong> Dota 2, Counter-Strike 2</p>
+                <p><strong>База организации:</strong> Белград, Сербия / Москва, РФ</p>
+                <p><strong>Социальные сети / мессенджеры:</strong></p>
+                <div class="social-links">
+                    <a href="https://vk.com/team_spirit" class="social-link" target="_blank">VK</a>
+                    <a href="https://discord.gg/F6nXYVxSV" class="social-link" target="_blank">Discord</a>
+                </div>
+                <p style="font-size:0.85rem; margin-top:0.6rem;">Академия Team Spirit — скаутинг каждый день</p>
+            </div>
+            <div class="card">
+                <h3>Подать заявку в Team Spirit</h3>
+                <form id="feedbackForm" action="#" method="post">
+                    <div class="form-group">
+                        <label>Ваше имя и никнейм <span class="required-star">*</span></label>
+                        <input type="text" id="name" name="name" placeholder="Иван 'examplE' Иванов" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Email <span class="required-star">*</span></label>
+                        <input type="email" id="email" name="email" placeholder="ivan@example.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Дисциплина <span class="required-star">*</span></label>
+                        <select id="topic" name="topic" required>
+                            <option value="">Выберите игру</option>
+                            <option value="Dota 2">Dota 2</option>
+                            <option value="CS2">Counter-Strike 2</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Ваш рейтинг / MMR / Faceit lvl <span class="required-star">*</span></label>
+                        <input type="text" id="rating" name="rating" placeholder="Dota: 9000 MMR / CS2: Faceit lvl 10" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Ссылка на демку / ID матча <span class="required-star">*</span></label>
+                        <input type="text" id="demo" name="demo" placeholder="Dota: ID матча / CS2: ссылка на demo или Faceit" required>
+                    </div>
+                    <div class="form-group">
+                        <label>О себе и достижениях</label>
+                        <textarea id="message" name="message" rows="4" placeholder="Расскажи о своих турнирных победах, опыте, роли в команде..."></textarea>
+                    </div>
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="consent" name="consent" required>
+                        <label for="consent" style="margin-bottom:0;">Я соглашаюсь на обработку данных и подтверждаю, что мне 16+ лет <span class="required-star">*</span></label>
+                    </div>
+                    <button type="submit" class="btn-submit">Отправить заявку на скаутинг</button>
+                    <div id="formStatus"></div>
+                </form>
+            </div>
+        </div>
+        <div class="additional-block">
+            <div class="info-card">
+                <h4>График скаутинга</h4>
+                <div class="schedule-item"><span>Понедельник — Пятница:</span><span>12:00 – 22:00</span></div>
+                <div class="schedule-item"><span>Суббота:</span><span>14:00 – 20:00</span></div>
+                <div class="schedule-item"><span>Воскресенье:</span><span>Выходной</span></div>
+                <div class="schedule-item"><span>Ответ на заявку:</span><span>до 14 дней</span></div>
+                <p style="margin-top:0.8rem; font-size:0.8rem;">Просматриваем каждую заявку, но отвечаем только прошедшим первичный отбор.</p>
+            </div>
+            <div class="info-card">
+                <h4>Часто задаваемые вопросы</h4>
+                <div class="faq-question">➤ Какие требования к рейтингу?</div>
+                <div class="faq-answer">Dota 2: от 8000 MMR. CS2: Faceit lvl 9-10 или топ-200 в регионе.</div>
+                <div class="faq-question">➤ Могу ли я подать заявку из другого региона?</div>
+                <div class="faq-answer">Да, рассматриваем игроков из Европы, СНГ и Азии.</div>
+                <div class="faq-question">➤ Что будет после отправки заявки?</div>
+                <div class="faq-answer">Скауты проверят демку. Если заинтересуете — пригласим на просмотр.</div>
+                <div class="faq-question">➤ Есть ли возрастные ограничения?</div>
+                <div class="faq-answer">Минимальный возраст — 16 лет. Для несовершеннолетних нужно согласие родителей.</div>
+                <div class="faq-question">➤ Что нужно приложить к заявке?</div>
+                <div class="faq-answer">ID матча с вашим лучшим перформансом. Для CS2 — ссылку на demo с Faceit или ESEA.</div>
+            </div>
+            <div class="info-card">
+                <h4>Как проходит скаутинг</h4>
+                <div class="instruction-step">1️. Заполни форму: ник, рейтинг, ссылка на демку.</div>
+                <div class="instruction-step">2️. Скауты анализируют механику, позиционирование и тимплей.</div>
+                <div class="instruction-step">3️. Прошедших приглашают на тестовые игры с академией.</div>
+                <div class="instruction-step">4️. Лучшие получают контракт с Team Spirit Academy.</div>
+                <div class="instruction-step">⭐️ Будь активен в соцсетях — скауты следят за комьюнити.</div>
+            </div>
+        </div>
+        <hr>
+        <footer>
+            🐉 © Team Spirit Макагон Ростислав. Все права защищены (наверно).! 🐉
+        </footer>
+    </div>
+</body>
+</html>
